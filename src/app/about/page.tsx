@@ -398,8 +398,8 @@ interface ExecutiveMember {
 
 const LEADERSHIP_MEMBERS: ExecutiveMember[] = [
   {
-    name: "Krishna Kumar Iyer",
-    role: "GENERAL MANAGER",
+    name: "Krishnakumar Iyer",
+    role: "CHIEF EXECUTIVE OFFICER",
     tier: "senior",
     initials: "KI",
     linkedin: "https://linkedin.com/in/krishna-kumar-iyer",
@@ -407,15 +407,15 @@ const LEADERSHIP_MEMBERS: ExecutiveMember[] = [
   },
   {
     name: "Yash Jhaveri",
-    role: "HEAD OF MARKETING & OPERATIONS",
+    role: "CHIEF BUSINESS OFFICER",
     tier: "senior",
     initials: "YJ",
-    linkedin: "https://linkedin.com/in/yash-jhaveri",
+    linkedin: "https://www.linkedin.com/in/yash-jhaveri-9a64459",
     description: "Driving commercial expansion, international indenting partnerships, and strategic pipelines since 2014.",
   },
   {
     name: "Atman Ajmera",
-    role: "BUSINESS DEVELOPMENT LEAD",
+    role: "CHIEF COMMERCIAL OFFICER",
     tier: "functional",
     initials: "AA",
     linkedin: "https://linkedin.com/in/atman-ajmera",
